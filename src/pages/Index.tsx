@@ -21,7 +21,7 @@ const Index = () => {
   /**
    * WHY: We handle the empty-input edge case here rather than disabling
    * the button, so the user can intentionally reset the greeting back
-   * to "Hello, World!" by submitting an empty textbox.
+   * to "Hello, World!!" by submitting an empty textbox.
    */
   const handleSubmit = () => {
     if (inputValue.trim() === "") {
@@ -46,7 +46,7 @@ const Index = () => {
     <div className="flex min-h-screen flex-col items-center justify-center gap-8 bg-background p-4">
       {/* The dynamic greeting — updates when the user submits a name */}
       <h1 className="text-4xl font-bold text-foreground">
-        Hello, {greeting}!
+        Hello, {greeting}!!
       </h1>
 
       <div className="flex gap-3">
