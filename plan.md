@@ -23,7 +23,8 @@ demonstrating Lovable → GitHub → manual edit loop.
   changes back to "Hello World!"
 
 ## Constraints
-- No frameworks - keep everything minimal and beginner-friendly
+- No frameworks - plain HTML, CSS, and JS only
+  and keep everything minimal and beginner-friendly
 - Single index.html file
 - Do not generate any unnecessary files and assets unless they 
   are used by this simple web application
